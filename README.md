@@ -17,10 +17,21 @@ Roguelike de ação em pixel art passado dentro de um cassino neon, em que tudo 
   <img src="img/combate.png" alt="Captura do jogo" width="640">
 </p>
 
+### 💀 Concluído: WALLSTREET ROGUES ✞ Mercado das Almas
+
+<p align="center">
+  <img src="img/wallstreet_rogues.jpg" alt="WALLSTREET ROGUES: o escritório abandonado do Purgatório Financeiro" width="640">
+</p>
+
+Roguelike de trading em pixel art: você morreu, mas sua dívida não. Opere o mercado das almas e sobreviva 10 ciclos no Purgatório Financeiro, com multiplayer local e online e ranking global. Feito de maio a outubro de 2026.
+
+**[▶️ Jogar no navegador](https://sls-triple.github.io/WALLSTREET-ROGUES/)** · **[Código](https://github.com/SLS-TRIPLE/WALLSTREET-ROGUES)**
+
 ### 🛠️ O que eu uso
 
 ![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Pixel Art](https://img.shields.io/badge/Pixel_Art-D6228F?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
